@@ -1649,6 +1649,13 @@ L:	linux-kernel@vger.kernel.org
 L:	fastboot@osdl.org
 S:	Maintained
 
+KLIBC/KINIT
+P:	H. Peter Anvin
+M:	hpa@zytor.com
+L:	klibc@zytor.com
+T:	git kernel.org:pub/scm/linux/kernel/git/hpa/linux-2.6-klibc.git
+S:	Maintained
+
 KPROBES
 P:	Prasanna S Panchamukhi
 M:	prasanna@in.ibm.com
