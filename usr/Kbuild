@@ -6,7 +6,7 @@ CONFIG_KLIBC := 1
 
 include-subdir := include
 klibc-subdir := klibc
-usr-subdirs  := kinit utils
+usr-subdirs  := kinit utils dash
 subdir-      := $(include-subdir) $(klibc-subdir) $(usr-subdirs)
 
 usr-subdirs  := $(addprefix _usr_,$(usr-subdirs))
