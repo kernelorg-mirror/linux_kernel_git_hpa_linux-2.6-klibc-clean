@@ -44,3 +44,24 @@ config INITRAMFS_ROOT_GID
 	  owned by group root in the initial ramdisk image.
 
 	  If you are not sure, leave it set to "0".
+
+config KLIBC_ERRLIST
+	bool "Early userspace real error messages" if EMBEDDED
+	default y
+	help
+	  If this is set, kinit (and other klibc-derived binaries)
+	  will have the standard list of error messages built in, and
+	  thus will report, for example, "No such file or directory"
+	  instead of "Error 1".  Leaving it out will save
+	  approximately 4K from each static binary (one, unless you
+	  have a different initramfs_source.txt) or the shared
+	  library.
+
+	  If you are not sure, "Y" is highly recommended.
+
+config KLIBC_ZLIB
+	bool
+	default y
+	help
+	  This builds the zlib portion of klibc.  This is currently
+	  required.
