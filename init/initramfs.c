@@ -7,6 +7,9 @@
 #include <linux/string.h>
 #include <linux/syscalls.h>
 
+unsigned long __initdata initrd_start, initrd_end;
+int __initdata initrd_below_start_ok;
+
 static __initdata char *message;
 static void __init error(char *x)
 {
